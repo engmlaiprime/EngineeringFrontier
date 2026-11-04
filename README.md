@@ -1,16 +1,30 @@
-## Hi there 👋
+FATEMEH MAHMOODABADI
 
-<!--
-**EngineeringFrontier/EngineeringFrontier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Advanced Artificial Intelligence | Intelligent Systems | Robotics
 
-Here are some ideas to get you started:
+Exploring and developing intelligent technologies at the intersection of Artificial Intelligence, Machine Learning, Deep Learning, Robotics, and Advanced Software Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Core Technology Domains
+
+- Artificial Intelligence, Generative AI, LLMs & AI Agents
+- Machine Learning, Deep Learning & Neural Networks
+- Data Science, Predictive Analytics & Forecasting
+- Computer Vision, Perception & Sensor Fusion
+- Robotics, Autonomous Systems & Intelligent Control
+- Autonomous Driving & Automotive AI
+- Industrial AI, Smart Mining & Predictive Maintenance
+- AI Engineering, MLOps & Scalable Intelligent Systems
+- Python, Software Architecture & Application Engineering
+- Web Technologies & Full-Stack Development
+
+Engineering Vision
+
+Connecting advanced artificial intelligence with real-world engineering challenges — developing intelligent software, predictive systems, autonomous technologies, and next-generation industrial solutions.
+
+Technology Interests
+
+Autonomous Mobility | Robotics | Smart Mining | Automotive Intelligence | Industrial Automation | Future AI Systems
+
+Mission
+
+To engineer intelligent solutions that transform complex data into actionable insights, predictive capabilities, and autonomous systems.
