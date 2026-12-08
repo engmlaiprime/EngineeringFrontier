@@ -1,75 +1,103 @@
-FATEMEH MAHMOODABADI
+Fatemeh Mahmoudabadi
 
-<p align="center">
-  <strong>ADVANCED ARTIFICIAL INTELLIGENCE | INTELLIGENT SYSTEMS | ROBOTICS</strong>
-</p><p align="center">
-  <em>Engineering Frontier — Engineering Beyond Today's Limits</em>
-</p><p align="center">
-  Exploring and developing intelligent technologies at the intersection of Artificial Intelligence, Machine Learning, Deep Learning, Robotics, and Advanced Software Engineering.
-</p>---
+Advanced Artificial Intelligence | Machine Learning | Software Engineering & Web Development
 
-CORE TECHNOLOGY DOMAINS
+ENGINEERING FRONTIER — Engineering Beyond Today's Limits
 
-Artificial Intelligence & Intelligent Computing
+Exploring, designing, and developing intelligent technologies at the intersection of Artificial Intelligence, Machine Learning, Deep Learning, advanced programming, and software engineering.
+
+---
+
+Core Technology Domains
+
+1. Artificial Intelligence & Intelligent Computing
 
 - Artificial Intelligence (AI)
-- Generative AI & Large Language Models (LLMs)
-- AI Agents
-- Machine Learning & Deep Learning
-- Neural Networks
+- Generative AI
+- Large Language Models (LLMs)
+- AI Agent Development
+- Prompt Engineering
+- Machine Learning
+- Deep Learning
+- Artificial Neural Networks
 
-Data Science & Perception
+2. Data Science & Predictive Intelligence
 
 - Data Science
-- Predictive Analytics & Forecasting
+- Data Analysis
+- Predictive Analytics
 - Computer Vision
 - Image Processing
-- Sensor Fusion
+- Machine Learning Model Development
+- Model Evaluation and Optimization
 
-Robotics & Autonomous Technologies
+3. AI Programming & Engineering
 
-- Robotics
-- Autonomous Systems
-- Intelligent Control
-- Autonomous Driving
-- Automotive AI
-
-Industrial & Advanced Engineering
-
-- Industrial AI
-- Smart Mining
-- Predictive Maintenance
-- Industrial Automation
-- Intelligent Systems
-
-Software & AI Engineering
-
-- Python Programming
+- Advanced Python Programming
+- AI-Powered Software Development
+- Machine Learning Algorithm Implementation
+- Intelligent Application Development
+- AI API Integration
 - Software Architecture
 - Backend Development
-- API Engineering
-- Web Technologies & Full-Stack Development
-- AI Engineering
 - MLOps
 - Scalable Intelligent Systems
+- Data Processing and Automation
+
+4. AI Editor & Intelligent Tools Engineering
+
+- Advanced AI Tools and Platforms
+- AI-Assisted Content Creation
+- AI-Based Image Generation and Editing
+- AI Video Generation and Editing
+- Advanced Prompt Design
+- Intelligent Workflow Engineering
+- AI Assistant Development
+- Integration of AI Tools into Digital Products
+
+5. Software Engineering & Application Development
+
+- Windows Application Development
+- Android Application Development
+- iOS Application Development
+- Java and Kotlin Programming
+- Cross-Platform Application Development
+- User Interface and User Experience Design (UI/UX)
+- Intelligent Software Development
+- API and AI Service Integration
+
+6. Web Design & Full-Stack Development
+
+- Modern and Responsive Web Design
+- Frontend and Backend Development
+- Python-Based Web Development
+- Django Development
+- Professional UI Design
+- Intelligent Web Applications
+- API Engineering
+- Technical SEO and Website Optimization
 
 ---
 
-ENGINEERING VISION
+Technology Interests & Programming
 
-Connecting advanced artificial intelligence with real-world engineering challenges — developing intelligent software, predictive systems, autonomous technologies, and next-generation industrial solutions.
-
-TECHNOLOGY INTERESTS
-
-Autonomous Mobility · Robotics · Smart Mining · Automotive Intelligence · Industrial Automation · Future AI Systems
-
-MISSION
-
-To engineer intelligent solutions that transform complex data into actionable insights, predictive capabilities, and autonomous systems.
+- Research and development in next-generation AI
+- Programming AI-powered systems
+- Designing and building intelligent tools from the ground up
+- Developing Machine Learning and Deep Learning models
+- Engineering practical AI Agents
+- Intelligent software engineering
+- Developing AI-powered mobile and desktop applications
+- Building modern web platforms and software products
+- Combining Python, intelligent algorithms, and emerging technologies
+- Transforming innovative ideas into real-world digital products
 
 ---
 
-<p align="center">
-  <strong>ENGINEERING FRONTIER</strong><br/>
-  <em>Exploring. Building. Advancing.</em>
-</p>
+Engineering Vision
+
+Bridging advanced Artificial Intelligence, Data Science, and Software Engineering to solve real-world challenges — from predictive algorithms to intelligent applications, platforms, and next-generation software systems.
+
+ENGINEERING FRONTIER
+
+Explore. Build. Advance.
